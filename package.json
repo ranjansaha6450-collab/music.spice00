@@ -1,0 +1,9 @@
+{
+  "name": "MUSIC.spice",
+  "lockfileVersion": 3,
+  "requires": true,
+  "packages": {},
+  "dependencies": {
+    "play-dl": "^1.9.7"
+  }
+}
